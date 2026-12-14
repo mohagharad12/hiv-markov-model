@@ -1,7 +1,7 @@
 # hiv-markov-model-excel
 # HIV Treatment Cost-Effectiveness | Excel Cohort Markov Model
 
-I built this cohort Markov model in Excel to work through the HIV treatment case study in *Decision Modelling for Health Economic Evaluation*. The case study compares zidovudine monotherapy with zidovudine plus lamivudine.
+I built this simple cohort Markov model in Excel to work through the HIV treatment case study in *Decision Modelling for Health Economic Evaluation*. The case study compares zidovudine monotherapy with zidovudine plus lamivudine.
 
 ## Model structure
 
